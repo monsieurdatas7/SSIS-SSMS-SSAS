@@ -1,0 +1,3 @@
+ID;Nom;Prenom;Salaire;Dte_Embauche;Departement
+5667;Negra;Abdou;20000;01/01/2005;Informatique
+5669;Charifi;RAchid;20000;01/01/2015;Informatique

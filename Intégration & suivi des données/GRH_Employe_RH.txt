@@ -1,0 +1,3 @@
+ID;Nom;Prenom;Salaire;Dte_Embauche;Departement
+2345;Hafid;Said;15000;01/01/2015;Ressources Humaines
+3444;Yahya;Alaoui;20000;01/01/2000;Ressources Humaines
