@@ -1,0 +1,7 @@
+Je vous montre comment importer un Data Warehouse depuis SQL Server Management Studio (SSMS) vers Power BI étape par étape.
+Vous apprendrez à connecter Power BI à SQL Server, sélectionner les tables du Data Warehouse et créer vos premières visualisations pour l’analyse des données.
+
+🔹 Connexion à SQL Server (SSMS)
+🔹 Import des tables du Data Warehouse
+🔹 Modélisation des données
+🔹 Analyse et visualisation dans Power BI
